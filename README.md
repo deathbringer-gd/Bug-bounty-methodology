@@ -167,6 +167,7 @@ target.com/
 │       └── submitted/
 │
 ├── scope.md
+├── program-info.md
 ├── out-of-scope.md
 ├── attack-vectors.md
 ├── impact.md
@@ -211,7 +212,7 @@ This methodology takes place in a Linux mint environment (but will most likely w
 
 #### Optional discovery-breadth tools
 
-These widen coverage and are used where marked *if installed* in the recon guides. The core methodology runs without them.
+These widen coverage and are used where marked if installed in the recon guides. The core methodology runs without them.
 
 | Tool | Used for | Official download or installation guide |
 |---|---|---|
